@@ -1,0 +1,25 @@
+text,label
+My password expired,access
+Cannot login today,access
+My account is locked,access
+Reset my password please,access
+The login page loops,access
+I am locked out,access
+My verification code expired,access
+Please help me sign in,access
+Need a refund,billing
+My card was charged twice,billing
+Where is the invoice,billing
+Please reverse this payment,billing
+The bill is wrong,billing
+Refund my subscription,billing
+Send the invoice again,billing
+Unexpected charge today,billing
+App freezes on launch,technical
+Screen turns black,technical
+Audio is distorted,technical
+Export fails,technical
+Search is slow,technical
+Notifications never arrive,technical
+Video keeps buffering,technical
+App crashes after update,technical
