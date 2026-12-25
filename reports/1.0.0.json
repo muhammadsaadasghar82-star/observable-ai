@@ -1,0 +1,122 @@
+[
+  {
+    "text": "My password expired",
+    "label": "access",
+    "prediction": "access"
+  },
+  {
+    "text": "Cannot login today",
+    "label": "access",
+    "prediction": "access"
+  },
+  {
+    "text": "My account is locked",
+    "label": "access",
+    "prediction": "access"
+  },
+  {
+    "text": "Reset my password please",
+    "label": "access",
+    "prediction": "access"
+  },
+  {
+    "text": "The login page loops",
+    "label": "access",
+    "prediction": "access"
+  },
+  {
+    "text": "I am locked out",
+    "label": "access",
+    "prediction": "access"
+  },
+  {
+    "text": "My verification code expired",
+    "label": "access",
+    "prediction": "access"
+  },
+  {
+    "text": "Please help me sign in",
+    "label": "access",
+    "prediction": "technical"
+  },
+  {
+    "text": "Need a refund",
+    "label": "billing",
+    "prediction": "billing"
+  },
+  {
+    "text": "My card was charged twice",
+    "label": "billing",
+    "prediction": "billing"
+  },
+  {
+    "text": "Where is the invoice",
+    "label": "billing",
+    "prediction": "billing"
+  },
+  {
+    "text": "Please reverse this payment",
+    "label": "billing",
+    "prediction": "billing"
+  },
+  {
+    "text": "The bill is wrong",
+    "label": "billing",
+    "prediction": "billing"
+  },
+  {
+    "text": "Refund my subscription",
+    "label": "billing",
+    "prediction": "billing"
+  },
+  {
+    "text": "Send the invoice again",
+    "label": "billing",
+    "prediction": "billing"
+  },
+  {
+    "text": "Unexpected charge today",
+    "label": "billing",
+    "prediction": "billing"
+  },
+  {
+    "text": "App freezes on launch",
+    "label": "technical",
+    "prediction": "technical"
+  },
+  {
+    "text": "Screen turns black",
+    "label": "technical",
+    "prediction": "technical"
+  },
+  {
+    "text": "Audio is distorted",
+    "label": "technical",
+    "prediction": "technical"
+  },
+  {
+    "text": "Export fails",
+    "label": "technical",
+    "prediction": "technical"
+  },
+  {
+    "text": "Search is slow",
+    "label": "technical",
+    "prediction": "technical"
+  },
+  {
+    "text": "Notifications never arrive",
+    "label": "technical",
+    "prediction": "technical"
+  },
+  {
+    "text": "Video keeps buffering",
+    "label": "technical",
+    "prediction": "technical"
+  },
+  {
+    "text": "App crashes after update",
+    "label": "technical",
+    "prediction": "technical"
+  }
+]

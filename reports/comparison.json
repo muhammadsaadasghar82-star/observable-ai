@@ -1,0 +1,20 @@
+{
+  "minimum": {
+    "accuracy": 0.9,
+    "access_recall": 0.85
+  },
+  "runs": {
+    "1.0.0": {
+      "run_id": "22a6006bab464f7c9aaccd0d06d4b994",
+      "decision": "PASS",
+      "accuracy": 0.9583333333333334,
+      "access_recall": 0.875
+    },
+    "1.1.0-rc.1": {
+      "run_id": "e71016f96f214c66b34e44d75177a8b6",
+      "decision": "BLOCK",
+      "accuracy": 0.8333333333333334,
+      "access_recall": 0.5
+    }
+  }
+}

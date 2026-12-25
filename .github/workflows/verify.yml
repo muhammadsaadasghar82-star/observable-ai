@@ -1,0 +1,30 @@
+name: Verify release
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: python monitor.py
+      - name: Confirm regression is blocked
+        run: |
+          code=0
+          python evaluate.py 1.1.0-rc.1 || code=$?
+          test "$code" = 1
+          python -c 'import json; assert json.load(open("reports/comparison.json"))["runs"]["1.1.0-rc.1"]["decision"] == "BLOCK"'
+      - name: Gate stable release
+        run: python evaluate.py 1.0.0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-release
+          path: |
+            app.py
+            requirements.txt
+            reports/

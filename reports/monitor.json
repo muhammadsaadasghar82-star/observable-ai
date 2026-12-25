@@ -1,0 +1,43 @@
+{
+  "windows": {
+    "reference": {
+      "count": 20,
+      "error_rate": 0,
+      "mean_chars": 13.05,
+      "p95_ms": 0.6819
+    },
+    "shifted": {
+      "count": 20,
+      "error_rate": 0.2,
+      "mean_chars": 109.0625,
+      "p95_ms": 0.6192
+    }
+  },
+  "length_ratio": 8.35727969348659,
+  "alerts": [
+    "HTTP errors above 5%",
+    "Mean input length above 2x reference"
+  ],
+  "rollback": [
+    {
+      "health": {
+        "status": "ok",
+        "version": "1.1.0-rc.1"
+      },
+      "probe": {
+        "label": "technical",
+        "version": "1.1.0-rc.1"
+      }
+    },
+    {
+      "health": {
+        "status": "ok",
+        "version": "1.0.0"
+      },
+      "probe": {
+        "label": "access",
+        "version": "1.0.0"
+      }
+    }
+  ]
+}
